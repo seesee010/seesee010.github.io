@@ -1,4 +1,4 @@
-last_updated: '2026-11-30T06:26:04.794804+00:00'
+last_updated: '2026-12-01T14:30:13.319765+00:00'
 username: seesee010
 repositories:
 - name: lo3-core
@@ -23,12 +23,12 @@ repositories:
 - name: dotfiles
   description: My dotfiles
   url: https://github.com/seesee010/dotfiles
-  stars: 0
+  stars: 1
   forks: 0
   language: Shell
   language_color: '#89e051'
   homepage: ''
-  updated_at: '2026-10-20T05:16:01Z'
+  updated_at: '2026-11-30T10:03:26Z'
   topics:
   - bash
   - bashrc
@@ -45,12 +45,12 @@ repositories:
     A pcb - with CPU, Sensor, Display. The core functionality is to gain data (from
     the sensor) and to show them on screen (per spi). Sensor is speaking per i2c'
   url: https://github.com/seesee010/stm32-lcd-thermometer
-  stars: 0
+  stars: 1
   forks: 0
   language: KiCad Layout
   language_color: '#2f4aab'
   homepage: ''
-  updated_at: '2026-09-01T20:40:40Z'
+  updated_at: '2026-11-30T10:03:32Z'
   topics:
   - gerber
   - gerber-files
@@ -65,12 +65,12 @@ repositories:
 - name: keyboard
   description: From "how to build the keyboard" to the layout to some themes.
   url: https://github.com/seesee010/keyboard
-  stars: 0
+  stars: 1
   forks: 0
   language: null
   language_color: null
   homepage: ''
-  updated_at: '2026-10-04T04:53:31Z'
+  updated_at: '2026-11-30T10:03:31Z'
   topics:
   - dactyl-manuform
   - firmware
@@ -83,10 +83,10 @@ repositories:
 - name: webuntis-frontend
   description: the best frontend
   url: https://github.com/toolsRebuild/webuntis-frontend
-  stars: 2
+  stars: 14
   forks: 1
   language: TypeScript
   language_color: '#3178c6'
   homepage: ''
-  updated_at: '2026-11-17T14:39:19Z'
+  updated_at: '2026-11-30T12:53:13Z'
   topics: []
