@@ -1,4 +1,4 @@
-last_updated: '2026-12-14T12:38:25.338627+00:00'
+last_updated: '2026-12-15T18:29:51.238837+00:00'
 username: seesee010
 repositories:
 - name: lo3-core
@@ -83,10 +83,10 @@ repositories:
 - name: webuntis-frontend
   description: the best frontend
   url: https://github.com/toolsRebuild/webuntis-frontend
-  stars: 15
+  stars: 16
   forks: 1
   language: TypeScript
   language_color: '#3178c6'
   homepage: ''
-  updated_at: '2026-12-07T10:34:57Z'
+  updated_at: '2026-12-15T08:19:08Z'
   topics: []
